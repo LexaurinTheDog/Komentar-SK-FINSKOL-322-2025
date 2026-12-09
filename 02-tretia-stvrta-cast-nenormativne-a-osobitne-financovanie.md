@@ -544,7 +544,7 @@ Písmeno b) kryje **odstupné** pedagogického a odborného zamestnanca, ktorý 
 
 Písmeno c) kryje náklady na **vakcíny proti chrípke a proti hepatitíde typu A a B** pre pedagogických a odborných zamestnancov podľa § 79 zákona č. 138/2019 Z. z. (poznámka [32]).
 
-Údaje zo žiadostí poskytuje regionálny úrad ministerstvu podľa § 44 ods. 3 a oznámenie a rozpis prostriedkov sa riadi § 29.
+Regionálny úrad odovzdáva ministerstvu údaje zo žiadostí v režime § 44 ods. 3; oznámenie a rozpis pridelených prostriedkov sa riadi § 29.
 
 ### § 29
 
@@ -768,4 +768,4 @@ Prostriedky ministerstvo môže prideliť na **žiadosť regionálneho úradu**.
 
 Odsek 2 ukladá regionálnemu úradu rozpísať pridelené prostriedky jednotlivým školám a zariadeniam do **15 dní** od pridelenia. Nedodržanie lehoty je sankcionované podľa § 42 ods. 1 písm. a) bod 4, hoci formálne je pokuta v § 42 koncipovaná ako pokuta zriaďovateľovi.
 
-Školy, ktorým boli pridelené prostriedky podľa § 32, sú zahrnuté do povinnosti vypracovať správu o hospodárení podľa § 40 ods. 1. Údaje zo žiadostí poskytuje regionálny úrad ministerstvu podľa § 44 ods. 3 a osobné údaje získané na účel poskytnutia týchto prostriedkov sa uchovávajú najdlhšie 10 rokov (§ 45 ods. 2 písm. b).
+Školy, ktorým boli pridelené prostriedky podľa § 32, sú zahrnuté do povinnosti vypracovať správu o hospodárení podľa § 40 ods. 1. Na odovzdávanie údajov zo žiadostí ministerstvu sa vzťahuje § 44 ods. 3 a osobné údaje získané na účel poskytnutia týchto prostriedkov sa uchovávajú najdlhšie 10 rokov (§ 45 ods. 2 písm. b).
